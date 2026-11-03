@@ -1,0 +1,5 @@
+session.lock
+level.dat_old
+*.dat_old
+baritone/
+lunar_hosted_world_data.json

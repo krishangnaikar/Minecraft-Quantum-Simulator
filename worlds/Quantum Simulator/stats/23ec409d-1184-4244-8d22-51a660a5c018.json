@@ -1,0 +1,49 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:lava_bucket": 1,
+      "minecraft:repeater": 46,
+      "minecraft:lever": 25,
+      "minecraft:oak_button": 6,
+      "minecraft:observer": 9,
+      "minecraft:honeycomb": 2,
+      "minecraft:redstone": 296,
+      "minecraft:copper_bulb": 12,
+      "minecraft:birch_log": 1,
+      "minecraft:hopper": 23,
+      "minecraft:comparator": 28,
+      "minecraft:redstone_lamp": 60,
+      "minecraft:oak_sign": 19,
+      "minecraft:glass": 1,
+      "minecraft:redstone_torch": 90,
+      "minecraft:target": 45,
+      "minecraft:dropper": 9,
+      "minecraft:sandstone": 311,
+      "minecraft:activator_rail": 29
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 145498,
+      "minecraft:inspect_dropper": 39,
+      "minecraft:walk_one_cm": 148229,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_dealt": 23,
+      "minecraft:play_time": 145498,
+      "minecraft:jump": 805,
+      "minecraft:time_since_death": 145498,
+      "minecraft:sprint_one_cm": 59531,
+      "minecraft:inspect_hopper": 67,
+      "minecraft:total_world_time": 723364,
+      "minecraft:fly_one_cm": 350605,
+      "minecraft:crouch_one_cm": 4791,
+      "minecraft:sneak_time": 3659
+    },
+    "minecraft:picked_up": {
+      "minecraft:redstone_torch": 10,
+      "minecraft:wooden_sword": 16,
+      "minecraft:birch_log": 4,
+      "minecraft:lever": 1,
+      "minecraft:redstone": 4
+    }
+  },
+  "DataVersion": 4671
+}
