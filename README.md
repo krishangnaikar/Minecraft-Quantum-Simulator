@@ -2,7 +2,7 @@
 
 A Minecraft redstone build that classically simulates one qubit using three bits `(x, z, r)` in the stabilizer representation.
 
-The project notes record X, Z, Hadamard, and computational-basis measurement gates. The S gate was designed, but its construction is unconfirmed. A two-qubit expansion is planned. This is a classical Clifford-circuit simulation and does not provide quantum speedup.
+The project notes record X, Z, Hadamard, and computational-basis measurement gates. This is a classical Clifford-circuit simulation and does not provide quantum speedup.
 
 ## Open the world
 
